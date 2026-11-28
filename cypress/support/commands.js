@@ -23,3 +23,8 @@
 //
 // -- This will overwrite an existing command --
 // Cypress.Commands.overwrite('visit', (originalFn, url, options) => { ... })
+
+Cypress.Commands.add('buscarLivro', (termo) => {
+  cy.get('#search').should('be.visible').clear().type(termo);
+  cy.get('button[aria-label="buscar produtos na loja"]').click();
+});

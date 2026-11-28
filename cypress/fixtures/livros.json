@@ -1,0 +1,10 @@
+{
+  "livroValido": {
+    "titulo": "Dom Casmurro",
+    "autor": "Machado de Assis"
+  },
+  "livroDetalhes": {
+    "titulo": "O Pequeno Príncipe"
+  },
+  "termoInexistente": "LivroTotalmenteInexistenteXYZ987654"
+}
